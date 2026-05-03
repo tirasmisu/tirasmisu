@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @tirasmisu
 - 👀 I’m interested in internships!
-- 🌱 I’m currently learning JavaScript :>
+- 🌱 I’m currently learning Rust :>
 - 💞️ I’m looking to collaborate on any new projects!
 - 📫 How to reach me buff_ on discord
 - 😄 Pronouns: he/him
