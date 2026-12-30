@@ -18,9 +18,9 @@ Hosted Discord moderation, audit logging, DM support tickets, raid protection, a
 ### [Rustex OS](https://github.com/tirasmisu/rustex-os)
 Custom phone operating system written from the top down in `no_std` Rust for the Vortex V3 flip phone (MediaTek MT6739 ARMv7, 2 GB RAM, keypad + hinge). Zero Android framework, zero libc, zero Java.
 
-- Own `vortex-init` PID 1 and raw ARM syscall UI driving both 240x320 and 128x128 displays at ~50 fps
-- Fast-charge DTB fix (`SwitchCharging`, 845 mA) and USB CDC-ACM diagnostic console
-- End-to-end IPv4 and IPv6 cellular packet data verified over live TCP/HTTP on boot
+- Custom `vortex-init` PID 1 and raw ARM syscall UI with **adaptive dual-display refresh** (240x320 main + 128x128 outer, pipelined DBI transfers) that scales smoothly during interaction and throttles/sleeps when idle for high battery efficiency
+- **Deep-sleep standby power engineering**: true suspend/wake via hall-sensor hinge interrupt, dark-phone cellular reachability without waking the radio or display, automatic audio codec power-down, and fast-charge DTB fix (`SwitchCharging`, 845 mA)
+- **Live cellular stack**: voice call audio (speaker, mute, Sound/Vibrate/Silent ringer modes), SMS, contacts, persistent `nvdata` settings, and verified IPv4/IPv6 packet data
 
 ### [StarBurst Technologies](https://github.com/tirasmisu/starburst-technologies)
 Pure Rust core library (`starburst-core`), CLI, Axum web dashboard, and Particle Boron LTE/BLE firmware for controlling fiber and copper verification relays.
